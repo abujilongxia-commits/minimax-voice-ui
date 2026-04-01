@@ -1,0 +1,57 @@
+{
+  "name": "MiniMax Voice API Config",
+  "version": "1.0.0",
+  "description": "Andy-os 四大幹部聯合製作 - MiniMax 語音 API 調整介面",
+  "presets": {
+    "natural": {
+      "label": "自然對話",
+      "voice_id": "female-qn-qingsong",
+      "speed": 1.0,
+      "pitch": 0,
+      "volume": 1.0,
+      "emotion": "neutral"
+    },
+    "broadcast": {
+      "label": "廣播主持",
+      "voice_id": "male-qb-bear",
+      "speed": 1.1,
+      "pitch": 2,
+      "volume": 1.0,
+      "emotion": "neutral"
+    },
+    "story": {
+      "label": "有聲書",
+      "voice_id": "female-qb-jingdian",
+      "speed": 0.9,
+      "pitch": -1,
+      "volume": 0.9,
+      "emotion": "neutral"
+    },
+    "news": {
+      "label": "新聞播報",
+      "voice_id": "male-qn-qingsong",
+      "speed": 1.0,
+      "pitch": 1,
+      "volume": 1.0,
+      "emotion": "neutral"
+    }
+  },
+  "voice_models": {
+    "male-qn-qingse": "男聲-青年-清澀",
+    "male-qn-qingsong": "男聲-青年-輕松",
+    "male-qb-bear": "男聲-青年-磁性",
+    "male-qb-daily": "男聲-青年-日常",
+    "female-qn-qingse": "女聲-青年-清澀",
+    "female-qn-qingsong": "女聲-青年-輕松",
+    "female-qb-jingdian": "女聲-青年-經典",
+    "female-qb-daily": "女聲-青年-日常"
+  },
+  "emotions": {
+    "neutral": "中性",
+    "happy": "開心",
+    "sad": "悲傷",
+    "angry": "憤怒",
+    "fearful": "恐懼",
+    "surprised": "驚訝"
+  }
+}
